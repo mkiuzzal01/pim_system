@@ -1,0 +1,65 @@
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Production builds
+dist/
+build/
+client/dist/
+client/build/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Environment files
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE files
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test coverage
+coverage/
+*.lcov
+.nyc_output
+
+# Temporary files
+tmp/
+temp/
+/exports/
+
+# Database
+*.sqlite
+*.sqlite3
+
+# Docker volumes
+docker-data/
+
+# Cache
+.eslintcache
+.npm
+.yarn
+.cache/
+
+# TypeScript
+*.tsbuildinfo
+
+# Test files
+test-imports.js
+test-imports.ts
+.env.local
+.vscode/
+.env
+.env.*
+!.env.example
